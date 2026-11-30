@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block header %}
+  <h1>{% block title %}Obtener datos{% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+  <form action="{{ url_for('index') }}" method="post">
+    <label for="input_prompt">Escribe tu prompt</label>
+    <textarea id="prompt" name="input_prompt" rows="4" cols="50" placeholder="Escribe aquí tu consulta..."></textarea>
+    <input type="submit" value="Mandar prompt">
+    
+  </form>
+{% endblock %}
